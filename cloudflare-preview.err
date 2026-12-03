@@ -1,0 +1,145 @@
+2026-04-11T14:24:23Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-04-11T14:24:23Z INF Requesting new quick Tunnel on trycloudflare.com...
+2026-04-11T14:24:28Z INF +--------------------------------------------------------------------------------------------+
+2026-04-11T14:24:28Z INF |  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |
+2026-04-11T14:24:28Z INF |  https://epinions-hepatitis-exclusion-anonymous.trycloudflare.com                          |
+2026-04-11T14:24:28Z INF +--------------------------------------------------------------------------------------------+
+2026-04-11T14:24:28Z INF Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp]
+2026-04-11T14:24:28Z INF Version 2026.3.0 (Checksum 59b12880b24af581cf5b1013db601c7d843b9b097e9c78aa5957c7f39f741885)
+2026-04-11T14:24:28Z INF GOOS: windows, GOVersion: go1.24.13, GoArch: amd64
+2026-04-11T14:24:28Z INF Settings: map[ha-connections:1 p:http2 protocol:http2 url:http://127.0.0.1:8090]
+2026-04-11T14:24:28Z INF cloudflared will not automatically update on Windows systems.
+2026-04-11T14:24:28Z INF Generated Connector ID: a9b179d8-69b5-4c1a-803b-e4ab96d2e87e
+2026-04-11T14:24:28Z INF Initial protocol http2
+2026-04-11T14:24:28Z INF ICMP proxy will use 192.168.1.7 as source for IPv4
+2026-04-11T14:24:28Z INF ICMP proxy will use 2401:4900:882d:ceee:51f2:a1eb:a224:cf16 in zone Wi-Fi 2 as source for IPv6
+2026-04-11T14:24:28Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2026-04-11T14:24:28Z INF ICMP proxy will use 192.168.1.7 as source for IPv4
+2026-04-11T14:24:28Z INF ICMP proxy will use 2401:4900:882d:ceee:51f2:a1eb:a224:cf16 in zone Wi-Fi 2 as source for IPv6
+2026-04-11T14:24:28Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-04-11T14:24:29Z INF Registered tunnel connection connIndex=0 connection=7c51046f-9ef5-4ca8-863a-7ecb5ba6dbe8 event=0 ip=198.41.200.13 location=del06 protocol=http2
+2026-04-11T15:15:48Z ERR Serve tunnel error error="Error shutting down control stream: context canceled" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:15:48Z ERR failed to serve incoming request error="Error shutting down control stream: context canceled"
+2026-04-11T15:15:48Z INF Retrying connection in up to 1s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:15:50Z ERR Connection terminated error="Error shutting down control stream: context canceled" connIndex=0
+2026-04-11T15:16:01Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T15:16:01Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:16:01Z INF Retrying connection in up to 4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:16:04Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T15:16:36Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T15:16:36Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:16:36Z INF Retrying connection in up to 8s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:16:38Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T15:17:06Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T15:17:06Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:17:06Z INF Retrying connection in up to 16s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:17:22Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T15:19:25Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T15:19:25Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:19:25Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:19:54Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T15:20:00Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T15:20:00Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:20:00Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:20:01Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T15:23:44Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T15:23:44Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:23:44Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:23:58Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T15:26:20Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T15:26:20Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:26:20Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:26:44Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T15:29:50Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T15:29:50Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:29:50Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:30:06Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T15:30:17Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T15:30:17Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:30:17Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:30:45Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T15:33:27Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T15:33:27Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:33:27Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:33:56Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T15:36:10Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T15:36:10Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:36:10Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:36:18Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T15:37:31Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T15:37:31Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:37:31Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:37:51Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T15:41:19Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T15:41:19Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:41:19Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:41:47Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T15:45:01Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T15:45:01Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:45:01Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:45:04Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T15:50:23Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T15:50:23Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:50:23Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:50:52Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T15:53:34Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T15:53:34Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:53:34Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:53:36Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T15:54:29Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T15:54:30Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:54:30Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:54:35Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T15:59:09Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T15:59:09Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:59:09Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T15:59:12Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T16:03:15Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T16:03:15Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:03:15Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:03:34Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T16:04:29Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T16:04:29Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:04:29Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:04:36Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T16:07:33Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T16:07:33Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:07:33Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:07:49Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T16:09:26Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T16:09:26Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:09:26Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:09:58Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T16:13:44Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T16:13:44Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:13:44Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:14:09Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T16:16:15Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T16:16:15Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:16:15Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:16:23Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T16:19:14Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T16:19:14Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:19:14Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:19:42Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T16:20:21Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T16:20:21Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:20:21Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:20:33Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T16:21:33Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T16:21:34Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:21:34Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:21:58Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T16:24:27Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T16:24:27Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:24:27Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:24:57Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T16:26:42Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T16:26:42Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:26:42Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T16:27:02Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T17:00:29Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-04-11T17:00:29Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T17:00:29Z INF Retrying connection in up to 1m4s connIndex=0 event=0 ip=198.41.200.13
+2026-04-11T17:01:02Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-04-11T17:01:09Z INF Initiating graceful shutdown due to signal terminated ...

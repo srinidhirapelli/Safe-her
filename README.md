@@ -1,2 +1,24 @@
-# Safe-her
-SafeHer is an AI-powered women safety app that provides instant SOS alerts, real-time location tracking, and dynamic safety scoring to detect risks and ensure quick emergency response. It offers smart triggers, preventive alerts, and reliable support to enhance safety anytime, anywhere.
+# SafeHer Pro Web
+
+Web dashboard for the SafeHer Pro safety platform.
+
+## Development
+
+```sh
+npm install
+npm run dev
+```
+
+## Build
+
+```sh
+npm run build
+npm run preview
+```
+
+## Stack
+
+- Vite
+- React + TypeScript
+- Tailwind CSS
+- shadcn/ui
